@@ -752,3 +752,16 @@ html.sidebar-collapsed .sidebar-toggle svg{transform:none}
   .name-row{display:none}
   .sidebar-tool-row{justify-content:flex-start}
 }
+
+/* Home actions stay on one row when the sidebar is expanded */
+@media(min-width:1024px){
+  .home-actions{flex-wrap:nowrap;gap:.65rem}
+  .home-actions .button{padding:.72rem 1rem;font-size:.82rem;white-space:nowrap}
+  .home-actions .text-link{white-space:nowrap;font-size:.88rem}
+}
+
+/* Uniform nav hover, including the current page item */
+.nav-links a{transition:background var(--ease),color var(--ease),transform var(--ease)}
+.nav-links a:hover{background:var(--accent-soft);color:var(--rail-text);transform:translateX(3px)}
+.nav-links a[aria-current=page]:hover{background:var(--accent-soft);transform:translateX(3px)}
+html.sidebar-collapsed .nav-links a:hover{transform:none}
