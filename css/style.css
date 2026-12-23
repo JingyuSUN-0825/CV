@@ -765,3 +765,19 @@ html.sidebar-collapsed .sidebar-toggle svg{transform:none}
 .nav-links a:hover{background:var(--accent-soft);color:var(--rail-text);transform:translateX(3px)}
 .nav-links a[aria-current=page]:hover{background:var(--accent-soft);transform:translateX(3px)}
 html.sidebar-collapsed .nav-links a:hover{transform:none}
+
+/* Hamburger at sidebar top-right; no search box; collapsed tools fully visible */
+.site-header{gap:1.5rem}
+.name-row{position:absolute;top:1.15rem;right:1.15rem;margin:0}
+.name-row .sidebar-toggle{width:42px;height:42px}
+.brand{padding-right:3.2rem}
+html.sidebar-collapsed .brand{padding-right:0}
+html.sidebar-collapsed .name-row{top:.85rem;right:50%;transform:translateX(50%)}
+html.sidebar-collapsed .site-header{gap:1.1rem;padding-top:4.6rem}
+html.sidebar-collapsed .nav-links{gap:.15rem}
+html.sidebar-collapsed .nav-links a{padding:.6rem 0}
+.sidebar-tools{flex:none;padding-bottom:.2rem}
+@media(max-width:1023px){
+  .name-row{display:none}
+  .brand{padding-right:0}
+}
